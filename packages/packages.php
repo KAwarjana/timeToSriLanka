@@ -132,10 +132,10 @@
             <!-- Package 5 - Ella Day Tour -->
             <div class="pkg-card" data-pkg="5">
                 <div class="pkg-main-img-wrap">
-                    <img src="../resources/img/packages/nine-arch-bridge-ella-sri-lanka-0429.webp" class="pkg-main-img" alt="Ella Day Tour" />
+                    <img src="../resources/img/packages/Time-to-Ceylon-Nine-Arch-Bridge.png" class="pkg-main-img" alt="Ella Day Tour" />
                 </div>
                 <div class="pkg-thumb-row">
-                    <img src="../resources/img/packages/nine-arch-bridge-ella-sri-lanka-0429.webp" class="active" onclick="swapImage(this)" />
+                    <img src="../resources/img/packages/Time-to-Ceylon-Nine-Arch-Bridge.png" class="active" onclick="swapImage(this)" />
                     <img src="../resources/img/packages/little-adams-peak-ella-1024x683.webp" onclick="swapImage(this)" />
                     <img src="../resources/img/packages/Ella-Sri-Lanka.webp" onclick="swapImage(this)" />
                     <img src="../resources/img/packages/caption.webp" onclick="swapImage(this)" />
