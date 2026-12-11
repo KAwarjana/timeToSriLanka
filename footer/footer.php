@@ -34,7 +34,7 @@
               </svg>
             </a>
             <!-- Instagram -->
-            <a class="footer-social" href="https://www.instagram.com/private_sri_lanka_tours_?igsh=azZ5ZDhkODQ3N2g0&utm_source=qr" target="_blank" rel="noreferrer" title="Instagram">
+            <a class="footer-social" href="https://www.instagram.com/timetoceylon_/" target="_blank" rel="noreferrer" title="Instagram">
               <svg viewBox="0 0 24 24">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor"
                   stroke-width="2" />
